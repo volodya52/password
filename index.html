@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+</head>
+<body>
+    <div class="form">
+        <div class="password-generate">
+            <h2 class="gen-pass"></h2>
+        </div>
+        <h3 class="h3-text">Длина пароля</h3>
+        <div class="slide-bar">
+            <input type="range" id="range" minlength="4" maxlength="16" class="input-range">
+        </div>
+        <div class="check-box">
+            <h3 class="h3-text">Использовать<br>верхний регистр</h3>
+            <input type="checkbox" id="up" class="input-checkbox1">
+        </div>
+        <div class="check-box">
+            <h3 class="h3-text">Использовать<br>нижний регистр</h3>
+            <input type="checkbox" id="less" class="input-checkbox1">
+        </div>
+        <div class="check-box">
+            <h3 class="h3-text">Использовать<br>цифры</h3>
+            <input type="checkbox" class="input-checkbox1">
+        </div>
+        <div class="check-box">
+            <h3 class="h3-text">Использовать<br>специальные<br>символы</h3>
+            <input type="checkbox" class="input-checkbox1">
+        </div>
+        <button class="btn">Сгенерировать</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
